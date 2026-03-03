@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Facultad de Ingeniería</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<!-- ================= PORTADA ================= -->
+<div id="portada" class="seccion activa">
+  <div class="card">
+    <h1>Facultad de Ingeniería</h1>
+    <p>Nombre: Hernández Lira José Enrique</p>
+    <p>Carrera: Ingeniería en Sistemas Computacionales</p>
+    <p>Materia: Recursos y Necesidades de México</p>
+    <div class="imagenes">
+      <img src="Imagenes/portada.jpg">
+      <img src="Imagenes/mexportada.jpg">
+    </div>
+    <button onclick="mostrar('principal')">Entrar</button>
+  </div>
+</div>
+
+<!-- ================= MENU PRINCIPAL ================= -->
+<div id="principal" class="seccion">
+  <div class="card">
+    <h2>Menú Principal</h2>
+    <div class="menu">
+      <button onclick="mostrar('recursos')">Recursos</button>
+      <button onclick="mostrar('necesidades')">Necesidades de México</button>
+    </div>
+    <button onclick="mostrar('portada')">Regresar</button>
+  </div>
+</div>
+
+<!-- ================= RECURSOS ================= -->
+<div id="recursos" class="seccion">
+  <div class="card">
+    <h2>Recursos</h2>
+    <div class="menu">
+      <button onclick="mostrar('renovables')">1.1 Renovables</button>
+      <button onclick="mostrar('noRenovables')">1.2 No Renovables</button>
+      <button onclick="mostrar('problemas')">1.3 Problemas Ambientales</button>
+      <button onclick="mostrar('poblacion')">1.4 Población</button>
+    </div>
+    <button onclick="mostrar('principal')">Regresar</button>
+  </div>
+</div>
+
+<!-- ================= 1.1 RENOVABLES ================= -->
+<div id="renovables" class="seccion">
+  <div class="card">
+    <h2>1.1 Renovables</h2>
+    <p>México cuenta con amplias posibilidades para aprovechar energías renovables debido a su ubicación geográfica y diversidad natural. La energía solar y eólica representan alternativas estratégicas para diversificar la matriz energética y disminuir la dependencia de combustibles fósiles.</p>
+    <p>El impulso a estas fuentes favorece la innovación tecnológica y la creación de empleos vinculados a la transición energética. Además, contribuye a reducir emisiones contaminantes y a cumplir compromisos ambientales.</p>
+    <p>No obstante, el reto está en la inversión sostenida y la planeación integral. La sustentabilidad exige articular crecimiento económico con protección ambiental y bienestar social.</p>
+    <div class="imagenes">
+      <img src="Imagenes/RR1.jpg">
+      <img src="Imagenes/RR2.jpg">
+    </div>
+    <button onclick="mostrar('recursos')">Regresar</button>
+  </div>
+</div>
+
+<!-- ================= 1.2 NO RENOVABLES ================= -->
+<div id="noRenovables" class="seccion">
+  <div class="card">
+    <h2>1.2 No Renovables</h2>
+    <p>Los recursos no renovables han sido pilares del crecimiento económico nacional, especialmente el petróleo. Durante décadas financiaron gasto público e infraestructura.</p>
+    <p>Sin embargo, su carácter limitado y su impacto ambiental plantean riesgos estructurales. La volatilidad de precios internacionales también afecta la estabilidad económica.</p>
+    <p>La sustentabilidad propone reinvertir estos ingresos en sectores productivos diversificados que aseguren desarrollo a largo plazo.</p>
+    <div class="imagenes">
+      <img src="Imagenes/RNR1.jpg">
+      <img src="Imagenes/RNR2.jpg">
+    </div>
+    <button onclick="mostrar('recursos')">Regresar</button>
+  </div>
+</div>
+
+<!-- ================= 1.3 PROBLEMAS AMBIENTALES ================= -->
+<div id="problemas" class="seccion">
+  <div class="card">
+    <h2>1.3 Problemas Ambientales</h2>
+    <p>El crecimiento urbano e industrial ha generado contaminación del aire y del agua en diversas regiones del país. Esto afecta directamente la salud y la calidad de vida.</p>
+    <p>La deforestación y la pérdida de biodiversidad evidencian un modelo de desarrollo poco equilibrado con la naturaleza.</p>
+    <p>Integrar políticas ambientales a la planeación económica es clave para lograr un desarrollo verdaderamente sustentable.</p>
+    <div class="imagenes">
+      <img src="Imagenes/PA1.jpg">
+      <img src="Imagenes/PA2.jpg">
+    </div>
+    <button onclick="mostrar('recursos')">Regresar</button>
+  </div>
+</div>
+
+<!-- ================= 1.4 POBLACION ================= -->
+<div id="poblacion" class="seccion">
+  <div class="card">
+    <h2>1.4 Población</h2>
+    <p>La dinámica poblacional influye directamente en la demanda de empleo, vivienda y servicios. El crecimiento concentrado en zonas urbanas presiona la infraestructura.</p>
+    <p>La distribución desigual del ingreso genera diferencias significativas entre regiones.</p>
+    <p>Una política sustentable debe considerar planeación demográfica y equidad social.</p>
+    <div class="imagenes">
+      <img src="Imagenes/PO1.jpeg">
+      <img src="Imagenes/PO2.jpg">
+    </div>
+    <div class="menu">
+      <button onclick="mostrar('pobreza')">1.4.1 Pobreza</button>
+      <button onclick="mostrar('desempleo')">1.4.2 Desempleo</button>
+      <button onclick="mostrar('informal')">1.4.3 Economía Informal</button>
+    </div>
+    <button onclick="mostrar('recursos')">Regresar</button>
+  </div>
+</div>
+
+<!-- ================= SUBTEMAS POBLACION ================= -->
+<div id="pobreza" class="seccion">
+  <div class="card">
+    <h2>1.4.1 Pobreza</h2>
+    <p>La pobreza limita el acceso a servicios básicos y oportunidades de desarrollo.</p>
+    <p>Está vinculada con desigualdad estructural y falta de crecimiento inclusivo.</p>
+    <p>Superarla requiere políticas públicas integrales y generación de empleo digno.</p>
+    <div class="imagenes">
+      <img src="Imagenes/POBR1.jpg">
+      <img src="Imagenes/POBR2.jpg">
+    </div>
+    <button onclick="mostrar('poblacion')">Regresar</button>
+  </div>
+</div>
+
+<div id="desempleo" class="seccion">
+  <div class="card">
+    <h2>1.4.2 Desempleo</h2>
+    <p>El desempleo refleja insuficiencia en la capacidad productiva.</p>
+    <p>Genera inestabilidad social y fomenta la informalidad.</p>
+    <p>Impulsar inversión y capacitación es clave para su reducción.</p>
+    <div class="imagenes">
+      <img src="Imagenes/DESE1.png">
+      <img src="Imagenes/DESE2.jpg">
+    </div>
+    <button onclick="mostrar('poblacion')">Regresar</button>
+  </div>
+</div>
+
+<div id="informal" class="seccion">
+  <div class="card">
+    <h2>1.4.3 Economía Informal</h2>
+    <p>La informalidad agrupa actividades fuera del marco legal.</p>
+    <p>Aunque genera ingresos, limita protección social.</p>
+    <p>Reducirla implica fortalecer empleo formal y simplificar regulaciones.</p>
+    <div class="imagenes">
+      <img src="Imagenes/EI1.png">
+      <img src="Imagenes/EI2.jpg">
+    </div>
+    <button onclick="mostrar('poblacion')">Regresar</button>
+  </div>
+</div>
+
+<!-- ================= NECESIDADES ================= -->
+<div id="necesidades" class="seccion">
+  <div class="card">
+    <h2>Necesidades de México</h2>
+    <div class="menu">
+      <button onclick="mostrar('agro')">2.1 Desarrollo Agropecuario</button>
+      <button onclick="mostrar('industrial')">2.2 Desarrollo Industrial</button>
+      <button onclick="mostrar('servicios')">2.3 Desarrollo de Servicios</button>
+      <button onclick="mostrar('educacion')">2.4 Educación</button>
+    </div>
+    <button onclick="mostrar('principal')">Regresar</button>
+  </div>
+</div>
+
+<!-- ================= 2.1 AGRO ================= -->
+<div id="agro" class="seccion">
+  <div class="card">
+    <h2>2.1 Desarrollo Agropecuario</h2>
+    <p>El sector agropecuario es esencial para seguridad alimentaria y empleo rural.</p>
+    <p>Enfrenta retos de baja productividad y desigualdad regional.</p>
+    <p>La modernización sustentable equilibra producción y conservación ambiental.</p>
+    <div class="imagenes">
+      <img src="https://via.placeholder.com/200x140">
+      <img src="https://via.placeholder.com/200x140">
+    </div>
+    <button onclick="mostrar('necesidades')">Regresar</button>
+  </div>
+</div>
+
+<!-- ================= 2.2 INDUSTRIAL ================= -->
+<div id="industrial" class="seccion">
+  <div class="card">
+    <h2>2.2 Desarrollo Industrial</h2>
+    <p>La industria transforma materias primas y genera empleo.</p>
+    <p>Existen desigualdades regionales en infraestructura.</p>
+    <p>Innovación y diversificación fortalecen competitividad internacional.</p>
+    <div class="imagenes">
+      <img src="https://via.placeholder.com/200x140">
+      <img src="https://via.placeholder.com/200x140">
+    </div>
+    <button onclick="mostrar('necesidades')">Regresar</button>
+  </div>
+</div>
+
+<!-- ================= 2.3 SERVICIOS ================= -->
+<div id="servicios" class="seccion">
+  <div class="card">
+    <h2>2.3 Desarrollo de Servicios</h2>
+    <p>El sector servicios representa gran parte del PIB nacional.</p>
+    <p>Incluye comercio, transporte y telecomunicaciones.</p>
+    <p>Su expansión refleja cambios estructurales en la economía.</p>
+    <div class="menu">
+      <button onclick="mostrar('transporte')">2.3.1 Transporte</button>
+      <button onclick="mostrar('telecom')">2.3.2 Telecomunicaciones</button>
+      <button onclick="mostrar('vivienda')">2.3.3 Vivienda</button>
+      <button onclick="mostrar('agua')">2.3.4 Agua y Alcantarillado</button>
+    </div>
+    <button onclick="mostrar('necesidades')">Regresar</button>
+  </div>
+</div>
+
+<!-- SUBTEMAS SERVICIOS (resumidos en 3 párrafos cada uno) -->
+<div id="transporte" class="seccion"><div class="card">
+<h2>2.3.1 Transporte</h2>
+<p>Conecta regiones y reduce costos productivos.</p>
+<p>La infraestructura insuficiente limita competitividad.</p>
+<p>Movilidad sustentable reduce emisiones.</p>
+<div class="imagenes"><img src="https://via.placeholder.com/200x140"><img src="https://via.placeholder.com/200x140"></div>
+<button onclick="mostrar('servicios')">Regresar</button>
+</div></div>
+
+<div id="telecom" class="seccion"><div class="card">
+<h2>2.3.2 Telecomunicaciones</h2>
+<p>La conectividad impulsa desarrollo moderno.</p>
+<p>La brecha digital genera desigualdad.</p>
+<p>Invertir en tecnología fortalece competitividad.</p>
+<div class="imagenes"><img src="https://via.placeholder.com/200x140"><img src="https://via.placeholder.com/200x140"></div>
+<button onclick="mostrar('servicios')">Regresar</button>
+</div></div>
+
+<div id="vivienda" class="seccion"><div class="card">
+<h2>2.3.3 Vivienda</h2>
+<p>La vivienda digna es indicador de bienestar.</p>
+<p>El crecimiento urbano desordenado genera problemas sociales.</p>
+<p>La planeación sustentable mejora calidad de vida.</p>
+<div class="imagenes"><img src="https://via.placeholder.com/200x140"><img src="https://via.placeholder.com/200x140"></div>
+<button onclick="mostrar('servicios')">Regresar</button>
+</div></div>
+
+<div id="agua" class="seccion"><div class="card">
+<h2>2.3.4 Agua potable y alcantarillado</h2>
+<p>El acceso al agua es esencial para la salud.</p>
+<p>La escasez y contaminación son retos crecientes.</p>
+<p>La gestión sustentable requiere infraestructura adecuada.</p>
+<div class="imagenes"><img src="https://via.placeholder.com/200x140"><img src="https://via.placeholder.com/200x140"></div>
+<button onclick="mostrar('servicios')">Regresar</button>
+</div></div>
+
+<div id="educacion" class="seccion"><div class="card">
+<h2>2.4 Educación</h2>
+<p>La educación impulsa movilidad social y productividad.</p>
+<p>Persisten brechas regionales de calidad.</p>
+<p>Invertir en capital humano fortalece desarrollo sustentable.</p>
+<div class="imagenes"><img src="https://via.placeholder.com/200x140"><img src="https://via.placeholder.com/200x140"></div>
+<button onclick="mostrar('necesidades')">Regresar</button>
+</div></div>
+
+<script src="script.js"></script>
+</body>
+</html>
